@@ -50,4 +50,6 @@ Did a search miss the command you expected? [Suggest a phrase or report an issue
 
 ## License
 
+Created and directed by Alisa, with AI-assisted implementation using OpenAI Codex.
+
 Application and build code © 2026 Alisa, [GPL-3.0-only](LICENSE). The catalog and third-party material have [separate notices](THIRD_PARTY.md). No affiliation with Microsoft.
