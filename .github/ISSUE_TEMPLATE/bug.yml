@@ -1,0 +1,23 @@
+name: Bug report · گزارش ایراد
+description: Use fictional examples only. اطلاعات شخصی یا سازمانی ننویس.
+title: "[Bug] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: App and Windows version · نسخه برنامه و ویندوز
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps and expected result · مراحل و نتیجه مورد انتظار
+      description: Do not attach real logs, screenshots with identifying details, or databases.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result · نتیجه مشاهده شده
+    validations:
+      required: true

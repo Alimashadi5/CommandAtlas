@@ -1,0 +1,17 @@
+name: Command or search suggestion · پیشنهاد فرمان یا جست‌وجو
+description: Share a search phrase or a public example.
+title: "[Catalog] "
+body:
+  - type: input
+    id: phrase
+    attributes:
+      label: Phrase or command · عبارت یا فرمان
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Expected match, example, precautions and source · نتیجه، مثال، احتیاط و منبع
+      description: Use synthetic examples only. هیچ نام یا نشانی واقعی وارد نکن.
+    validations:
+      required: true

@@ -1,0 +1,13 @@
+CommandAtlas 1.7.2 • Alisa
+
+پوشه را کامل استخراج کن و CommandAtlas.exe را از مسیر قابل نوشتن باز کن.
+برای جست‌وجو Ctrl+K را بزن و «ریست سرویس پرینتر» یا «ساخت پوشه» را بنویس.
+برنامه فرمان‌ها را اجرا نمی‌کند. قبل از استفاده، مقصد و مجوز دستور را بررسی کن.
+در کنار برنامه فایل UserData.db بدون رمزگذاری ساخته می‌شود. آن را منتشر نکن.
+برای ارتقا، ابتدا هر دو نسخه را ببند. از UserData.db پشتیبان بگیر و یک کپی به پوشه جدید منتقل کن. Commands.db جدید را نگه دار.
+
+Extract all files together in a writable folder. Open CommandAtlas.exe as a regular user.
+Press Ctrl+K to search. Review examples before use. The app does not execute commands.
+Keep UserData.db private. Back it up with the app closed before upgrading.
+Coverage.html contains the offline index. External reference links require internet.
+Application code is GPL-3.0-only. See LICENSE and THIRD_PARTY.md.
