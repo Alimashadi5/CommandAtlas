@@ -6,13 +6,13 @@
 
 اگر اسم فرمان را نمی‌دانی، کاری را که می‌خواهی انجام بدهی جست‌وجو کن. برنامه با واژه‌های هم‌معنی و قواعد محلی کار می‌کند و برای جست‌وجو نیازی به اینترنت ندارد.
 
-[English](README.md) · [مشارکت در پروژه](CONTRIBUTING.md) · [مجوزها](THIRD_PARTY.md)
+**[دانلود نسخهٔ پرتابل ویندوز](https://github.com/Alimashadi5/CommandAtlas/releases/download/v1.7.2-beta.1/CommandAtlas-v1.7.2-Portable.zip)** · [یادداشت انتشار و هش فایل‌ها](https://github.com/Alimashadi5/CommandAtlas/releases/tag/v1.7.2-beta.1) · [English](README.md)
 
 ![نمای فارسی برنامه در حالت تاریک](docs/images/dark.png)
 
 ## شروع در یک دقیقه
 
-۱. از بخش Releases صفحهٔ پروژه، فایل **CommandAtlas-v1.7.2-Portable.zip** را بگیر.
+۱. فایل **CommandAtlas-v1.7.2-Portable.zip** را از لینک بالا بگیر. این نسخهٔ آزمایشی امضای دیجیتال ندارد.
 
 ۲. تمام پوشه را در یک مسیر قابل نوشتن از حالت فشرده خارج کن. نسخهٔ هدف ویندوز ۱۰ یا ۱۱ با معماری ۶۴ بیتی و ‎.NET Framework 4.8 است.
 

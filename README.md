@@ -1,14 +1,18 @@
 # CommandAtlas
 
-**Find Windows commands by task, in Persian or English.** A portable, offline reference for CMD and PowerShell by **Alisa**.
+[![Public beta 1.7.2](https://img.shields.io/badge/beta-1.7.2-0969da)](https://github.com/Alimashadi5/CommandAtlas/releases/tag/v1.7.2-beta.1)
+[![Windows build](https://github.com/Alimashadi5/CommandAtlas/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/Alimashadi5/CommandAtlas/actions/workflows/build.yml)
+[![License GPL v3](https://img.shields.io/badge/license-GPLv3-57606a)](LICENSE)
 
-[راهنمای فارسی](README.fa.md) · [Build and contribute](CONTRIBUTING.md) · [Licensing](THIRD_PARTY.md)
+**Find Windows commands by task, in Persian or English.** Search 1,932 CMD and PowerShell entries offline, review examples and copy the command you need.
+
+**[Download for Windows x64](https://github.com/Alimashadi5/CommandAtlas/releases/download/v1.7.2-beta.1/CommandAtlas-v1.7.2-Portable.zip)** · [راهنمای فارسی](README.fa.md) · [Release notes and checksums](https://github.com/Alimashadi5/CommandAtlas/releases/tag/v1.7.2-beta.1)
 
 ![CommandAtlas showing bilingual examples for changing directories](docs/images/example.png)
 
 ## Start here
 
-1. Open **Releases** on the repository page. Download **CommandAtlas-v1.7.2-Portable.zip** from Assets.
+1. Download **CommandAtlas-v1.7.2-Portable.zip** above. This beta is unsigned.
 2. Extract the entire folder to a writable location on 64-bit Windows 10 or 11 with .NET Framework 4.8.
 3. Open **CommandAtlas.exe**. No installer or admin rights are required for browsing.
 4. Press **Ctrl+K**. Try **uninstall driver**, **restart print spooler**, **Get-Service** or **پاک کردن درایور**. Press **Esc** to go back.
@@ -21,11 +25,14 @@ The app displays and copies examples. It does not run them. Suggestions use loca
 | PowerShell | 1,642 |
 | Command cards, including syntax and checks | 9,933 |
 
-### Review a task
+<details>
+<summary>Walkthrough · Troubleshoot a printer service</summary>
 
 The printing guide separates a running service from a stopped one. Pick one method that fits the current state. Preview and study cards explain changes before you attempt them.
 
 ![Print service walkthrough](docs/images/printing.png)
+
+</details>
 
 ### Keep your notes private
 
@@ -33,11 +40,13 @@ Favorites, personal commands, preferences and notes live in **UserData.db** besi
 
 ## Build
 
-From the repository root in PowerShell, run `./build.ps1 -Test`. See [build requirements](CONTRIBUTING.md). The portable ZIP appears under **out**. A working directory with test files is never a release asset.
+The C# desktop app uses WPF and SQLite. A Python build script turns the editable SQL catalog into a local database. The portable app needs no Python installation.
+
+Run `./build.ps1 -Test` from the repository root in PowerShell to build the ZIP and open each command page in an isolated test window. The tests do not execute the examples. [Build requirements and contribution guide](CONTRIBUTING.md)
 
 ## Support
 
-CommandAtlas is free. Stars, reproducible issues, better examples and translations help keep it useful. Financial support is optional. There is currently no official payment link.
+Did a search miss the command you expected? [Suggest a phrase or report an issue](https://github.com/Alimashadi5/CommandAtlas/issues/new/choose) using fictional examples.
 
 ## License
 
